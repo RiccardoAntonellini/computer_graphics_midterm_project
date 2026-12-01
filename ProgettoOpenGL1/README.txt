@@ -5,6 +5,7 @@ DONKEY KONG 2D- PROGETTO MIDTERM DI COMPUTER GRAPHICS
 Applicazione grafica interattiva 2D ispirata al classico arcade Donkey Kong,
 sviluppata in C++ e OpenGL 3.3 Core con GLSL, GLFW, GLAD, GLM e Dear ImGui.
 
+!!! .slnx --> non compatibile con visual studio 2022 precedente alla 17.10
 
 --------------------------------------------------------------------------------
 1. REQUISITI E DIPENDENZE
